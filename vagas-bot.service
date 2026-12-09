@@ -1,0 +1,14 @@
+# systemd user unit: cp vagas-bot.service ~/.config/systemd/user/ && systemctl --user enable --now vagas-bot
+[Unit]
+Description=Vagas-bot: IT internship alerts -> Gmail
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=%h/vagas-bot
+ExecStart=/usr/bin/python3 -u %h/vagas-bot/bot.py
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=default.target
