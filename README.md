@@ -85,12 +85,6 @@ started from a wrong or missing alert that I noticed in my inbox.
 - **Fix:** errors are counted per source, and after 10 failures in a row the bot sends me an e-mail saying which
   source is failing. The other sources keep working.
 
-## How it was built
-
-I built this with an AI coding assistant (Claude Code). I defined what I needed (which sites, which filters,
-what counts as IT for me), tested it against real postings every day, and reported each wrong result.
-Each bug fix listed above started from a bad alert I noticed. I read and run the code, and I keep it running
-on my machine.
 
 ## Stack
 
